@@ -1,0 +1,10 @@
+# compiled binary
+ocr
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
